@@ -67,7 +67,7 @@ _TRACKING_QUERY_KEYS = {
 }
 _LOCAL_HOSTS = {"127.0.0.1", "localhost", "::1"}
 
-_ENV_LOCK = threading.Lock()
+_ENV_LOCK = threading.RLock()  # init_runtime_env() re-enters via resolve_proxy_mode()
 _CIRCUIT_LOCK = threading.Lock()
 _GH_LOCK = threading.Lock()
 
