@@ -1,0 +1,20 @@
+# MetaBot Search Kit — Python 依赖
+# 安装: pip install -r requirements.txt
+# 建议 Python 3.10+
+
+# 核心搜索脚本
+requests>=2.28.0
+ddgs>=9.0.0
+python-dotenv>=1.0.0
+
+# union-search-skill 依赖
+feedparser>=6.0.0
+loguru>=0.7.0
+lxml>=4.9.0
+Pygments>=2.15.0
+urllib3>=2.0.0
+
+# 微信搜索（wechat-search skill）
+beautifulsoup4>=4.11.0
+markdownify>=0.11.0
+DrissionPage>=4.0.0

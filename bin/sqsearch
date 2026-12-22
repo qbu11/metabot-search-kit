@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+KIT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+exec env PYTHONDONTWRITEBYTECODE=1 "$KIT_DIR/.venv/bin/python" -B "$KIT_DIR/scripts/sqsearch.py" "$@"
